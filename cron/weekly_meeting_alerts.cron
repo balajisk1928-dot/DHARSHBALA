@@ -1,0 +1,12 @@
+# EX9: Schedule Weekly Meeting Alerts with Cron
+# Runs every Monday at 09:00 AM server local time to dispatch weekly club meeting digests,
+# and runs event reminder generation daily at 08:00 AM.
+
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# Weekly club meeting alert (Every Monday at 09:00)
+0 9 * * 1 cd /app/applet && /bin/bash scripts/weekly_alert.sh >> logs/weekly_meeting_alerts.log 2>&1
+
+# Automated upcoming event reminder generation (Daily at 08:00)
+0 8 * * * cd /app/applet && /bin/bash scripts/generate_reminders.sh >> logs/cron_reminders.log 2>&1

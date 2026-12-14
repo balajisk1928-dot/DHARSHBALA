@@ -1,0 +1,6 @@
+{
+  "name": "QuadClubs",
+  "description": "Student Club Management Portal for campus organizations, event workflows, automated alerts, and club governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
